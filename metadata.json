@@ -1,0 +1,6 @@
+{
+  "name": "Blendy",
+  "description": "Full-screen real fruit smoothie flavour slider hero for Berry, Kiwi, Banana, and Strawberry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
